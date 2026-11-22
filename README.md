@@ -15,7 +15,7 @@ synthesized in code with NumPy, so there are no audio files to download.
 ## Quick start
 
 ```powershell
-git clone https://github.com/<your-username>/air-canvas-music.git
+git clone https://github.com/<joshuaarao42-arch>/AIR-CANVAS.git
 cd air-canvas-music
 py -3.12 -m venv .venv
 .venv\Scripts\activate
